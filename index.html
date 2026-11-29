@@ -2,21 +2,10 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-
-  <meta
-    name="viewport"
-    content="width=device-width, initial-scale=1.0"
-  >
-
-  <meta
-    name="description"
-    content="Har Ventures features local adventures, motorcycle journeys, food discoveries, technology, and community stories."
-  >
-
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Har Ventures features local adventures, motorcycle journeys, food discoveries, technology, and community stories.">
   <meta name="theme-color" content="#080b0f">
-
   <title>Har Ventures | Bawat Biyahe, May Kuwento</title>
-
   <style>
     :root {
       --background: #080b0f;
@@ -29,16 +18,8 @@
       --border: #292f38;
     }
 
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    html {
-      scroll-behavior: smooth;
-    }
-
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
     body {
       min-height: 100vh;
       overflow-x: hidden;
@@ -47,901 +28,344 @@
       font-family: Arial, Helvetica, sans-serif;
       line-height: 1.6;
     }
-
-    img {
-      max-width: 100%;
-    }
-
-    a {
-      color: inherit;
-      text-decoration: none;
-    }
-
-    .container {
-      width: 90%;
-      max-width: 1150px;
-      margin: 0 auto;
-    }
-
-    /* NAVIGATION */
+    img { max-width: 100%; }
+    a { color: inherit; text-decoration: none; }
+    .container { width: 90%; max-width: 1150px; margin: 0 auto; }
 
     .navbar {
-      position: sticky;
-      top: 0;
-      z-index: 1000;
+      position: sticky; top: 0; z-index: 1000;
       background: rgba(8, 11, 15, 0.94);
       border-bottom: 1px solid var(--border);
       backdrop-filter: blur(15px);
       -webkit-backdrop-filter: blur(15px);
     }
-
     .nav-container {
-      min-height: 76px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 20px;
+      min-height: 76px; display: flex; align-items: center;
+      justify-content: space-between; gap: 20px;
     }
-
     .brand {
-      display: flex;
-      align-items: center;
-      gap: 13px;
-      color: #ffffff;
-      font-size: 19px;
-      font-weight: 900;
-      letter-spacing: 1px;
+      display: flex; align-items: center; gap: 13px;
+      color: #fff; font-size: 19px; font-weight: 900; letter-spacing: 1px;
     }
-
     .nav-logo {
-      width: 55px;
-      height: 55px;
-      display: block;
-      flex-shrink: 0;
-      object-fit: contain;
-      object-position: center;
-      border-radius: 10px;
-      filter: drop-shadow(
-        0 5px 12px rgba(0, 0, 0, 0.45)
-      );
+      width: 55px; height: 55px; display: block; flex-shrink: 0;
+      object-fit: contain; object-position: center; border-radius: 10px;
+      filter: drop-shadow(0 5px 12px rgba(0, 0, 0, 0.45));
     }
-
     .nav-links {
-      display: flex;
-      align-items: center;
-      gap: 26px;
-      list-style: none;
+      display: flex; align-items: center; gap: 26px; list-style: none;
     }
-
     .nav-links a {
-      color: #c1c7d0;
-      font-size: 15px;
-      font-weight: 700;
+      color: #c1c7d0; font-size: 15px; font-weight: 700;
       transition: color 0.2s ease;
     }
-
-    .nav-links a:hover {
-      color: var(--yellow);
-    }
-
-    /* HERO SECTION */
+    .nav-links a:hover { color: var(--yellow); }
 
     .hero {
-      min-height: 86vh;
-      display: flex;
-      align-items: center;
-      padding: 70px 0;
-
+      min-height: 86vh; display: flex; align-items: center; padding: 70px 0;
       background:
-        radial-gradient(
-          circle at 85% 20%,
-          rgba(255, 166, 0, 0.19),
-          transparent 30%
-        ),
-        radial-gradient(
-          circle at 15% 80%,
-          rgba(255, 92, 0, 0.11),
-          transparent 28%
-        ),
+        radial-gradient(circle at 85% 20%, rgba(255, 166, 0, 0.19), transparent 30%),
+        radial-gradient(circle at 15% 80%, rgba(255, 92, 0, 0.11), transparent 28%),
         var(--background);
     }
-
     .hero-grid {
-      display: grid;
-      grid-template-columns: 1.08fr 0.92fr;
-      align-items: center;
-      gap: 55px;
+      display: grid; grid-template-columns: 1.08fr 0.92fr;
+      align-items: center; gap: 55px;
     }
-
     .small-label {
-      display: inline-block;
-      margin-bottom: 18px;
-      padding: 7px 14px;
-      color: var(--yellow);
-      background: rgba(255, 176, 0, 0.08);
-      border: 1px solid rgba(255, 176, 0, 0.45);
-      border-radius: 30px;
-      font-size: 13px;
-      font-weight: 800;
-      letter-spacing: 1px;
+      display: inline-block; margin-bottom: 18px; padding: 7px 14px;
+      color: var(--yellow); background: rgba(255, 176, 0, 0.08);
+      border: 1px solid rgba(255, 176, 0, 0.45); border-radius: 30px;
+      font-size: 13px; font-weight: 800; letter-spacing: 1px;
       text-transform: uppercase;
     }
-
     .hero h1 {
-      margin-bottom: 17px;
-      font-size: clamp(58px, 9vw, 105px);
-      font-weight: 900;
-      line-height: 0.88;
-      letter-spacing: -5px;
+      margin-bottom: 17px; font-size: clamp(58px, 9vw, 105px);
+      font-weight: 900; line-height: 0.88; letter-spacing: -5px;
     }
-
-    .hero h1 span {
-      color: var(--yellow);
-    }
-
+    .hero h1 span { color: var(--yellow); }
     .tagline {
-      margin-bottom: 16px;
-      color: #ffffff;
-      font-size: clamp(22px, 3vw, 31px);
-      font-weight: 800;
+      margin-bottom: 16px; color: #fff;
+      font-size: clamp(22px, 3vw, 31px); font-weight: 800;
     }
-
     .hero-description {
-      max-width: 650px;
-      margin-bottom: 30px;
-      color: var(--muted);
-      font-size: 17px;
+      max-width: 650px; margin-bottom: 30px;
+      color: var(--muted); font-size: 17px;
     }
 
-    /* BUTTONS */
-
-    .buttons {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 13px;
-    }
-
+    .buttons { display: flex; flex-wrap: wrap; gap: 13px; }
     .button {
-      min-height: 51px;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      padding: 13px 22px;
-      border-radius: 10px;
-      font-size: 15px;
-      font-weight: 800;
-
-      transition:
-        transform 0.2s ease,
-        border-color 0.2s ease,
+      min-height: 51px; display: inline-flex; align-items: center;
+      justify-content: center; padding: 13px 22px; border-radius: 10px;
+      font-size: 15px; font-weight: 800;
+      transition: transform 0.2s ease, color 0.2s ease,
+        background-color 0.2s ease, border-color 0.2s ease,
         box-shadow 0.2s ease;
     }
-
-    .button:hover {
-      transform: translateY(-3px);
-    }
-
+    .button:hover { transform: translateY(-3px); }
     .button-primary {
-      color: #111111;
-
-      background:
-        linear-gradient(
-          135deg,
-          #ffc400,
-          var(--orange)
-        );
-
-      box-shadow:
-        0 13px 28px rgba(255, 105, 0, 0.20);
+      color: #111; background: linear-gradient(135deg, #ffc400, var(--orange));
+      box-shadow: 0 13px 28px rgba(255, 105, 0, 0.20);
     }
-
-    .button-primary:hover {
-      box-shadow:
-        0 16px 35px rgba(255, 105, 0, 0.32);
-    }
-
+    .button-primary:hover { box-shadow: 0 16px 35px rgba(255, 105, 0, 0.32); }
     .button-secondary {
-      color: #ffffff;
-      background: #171b21;
-      border: 1px solid #3b424d;
+      color: #fff; background: #171b21; border: 1px solid #3b424d;
     }
-
-    .button-secondary:hover {
-      border-color: var(--yellow);
-    }
+    .button-secondary:hover { border-color: var(--yellow); }
 
     /* LARGE HERO LOGO */
-
     .hero-visual {
-      position: relative;
-      min-height: 470px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 62px 35px 40px;
-      overflow: hidden;
-      border: 1px solid var(--border);
-      border-radius: 30px;
-
+      position: relative; height: 470px; min-height: 0;
+      display: flex; align-items: center; justify-content: center;
+      padding: 45px 35px; overflow: hidden;
+      border: 1px solid var(--border); border-radius: 30px;
       background:
-        radial-gradient(
-          circle at center,
-          rgba(255, 176, 0, 0.14),
-          transparent 55%
-        ),
-        linear-gradient(
-          145deg,
-          rgba(255, 176, 0, 0.10),
-          transparent 45%
-        ),
+        radial-gradient(circle at center, rgba(255, 176, 0, 0.14), transparent 55%),
+        linear-gradient(145deg, rgba(255, 176, 0, 0.10), transparent 45%),
         #13171c;
-
-      box-shadow:
-        0 25px 60px rgba(0, 0, 0, 0.45);
+      box-shadow: 0 25px 60px rgba(0, 0, 0, 0.45);
     }
-
     .hero-visual::before {
-      content: "";
-      position: absolute;
-      top: -110px;
-      left: -100px;
-      width: 250px;
-      height: 250px;
-      border-radius: 50%;
-      background: rgba(255, 176, 0, 0.08);
-      filter: blur(5px);
+      content: ""; position: absolute; top: -110px; left: -100px;
+      width: 250px; height: 250px; border-radius: 50%;
+      background: rgba(255, 176, 0, 0.08); filter: blur(5px);
     }
-
     .hero-visual::after {
-      content: "";
-      position: absolute;
-      right: -120px;
-      bottom: -130px;
-      width: 300px;
-      height: 300px;
-      border-radius: 50%;
+      content: ""; position: absolute; right: -120px; bottom: -130px;
+      width: 300px; height: 300px; border-radius: 50%;
       background: rgba(255, 104, 0, 0.08);
     }
-
     .hero-logo-image {
-      position: relative;
-      z-index: 3;
-      width: 92%;
-      max-width: 430px;
-      max-height: 390px;
-      display: block;
-      object-fit: contain;
-      object-position: center;
-
-      filter:
-        drop-shadow(
-          0 26px 35px rgba(0, 0, 0, 0.55)
-        );
+      position: relative; z-index: 3; width: 92%; height: 350px;
+      max-width: 430px; max-height: 100%; display: block;
+      object-fit: contain; object-position: center;
+      filter: drop-shadow(0 26px 35px rgba(0, 0, 0, 0.55));
     }
-
     .follower-box {
-      position: absolute;
-      top: 22px;
-      right: 22px;
-      z-index: 5;
-      padding: 13px 17px;
-      color: #ffffff;
-      background: rgba(8, 11, 15, 0.90);
-      border: 1px solid #3a4049;
-      border-radius: 15px;
-      text-align: center;
-      backdrop-filter: blur(10px);
-      -webkit-backdrop-filter: blur(10px);
+      position: absolute; top: 22px; right: 22px; z-index: 5;
+      padding: 13px 17px; color: #fff; background: rgba(8, 11, 15, 0.90);
+      border: 1px solid #3a4049; border-radius: 15px; text-align: center;
+      backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
     }
-
     .follower-box strong {
-      display: block;
-      color: var(--yellow);
-      font-size: 27px;
-      font-weight: 900;
-      line-height: 1.1;
+      display: block; color: var(--yellow); font-size: 27px;
+      font-weight: 900; line-height: 1.1;
     }
+    .follower-box span { color: var(--muted); font-size: 12px; }
 
-    .follower-box span {
-      color: var(--muted);
-      font-size: 12px;
-    }
-
-    /* GENERAL SECTIONS */
-
-    .section {
-      padding: 90px 0;
-    }
-
+    .section { padding: 90px 0; }
     .section-title {
-      margin-bottom: 15px;
-      font-size: clamp(35px, 5vw, 52px);
-      line-height: 1.1;
+      margin-bottom: 15px; font-size: clamp(35px, 5vw, 52px); line-height: 1.1;
     }
-
     .section-intro {
-      max-width: 720px;
-      margin-bottom: 35px;
-      color: var(--muted);
-      font-size: 17px;
+      max-width: 720px; margin-bottom: 35px;
+      color: var(--muted); font-size: 17px;
     }
-
-    /* CONTENT CARDS */
-
-    .cards {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 20px;
-    }
-
+    .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
     .card {
-      min-height: 270px;
-      padding: 30px;
-
-      background:
-        linear-gradient(
-          145deg,
-          #171c22,
-          #11151a
-        );
-
-      border: 1px solid var(--border);
-      border-radius: 20px;
-
-      transition:
-        transform 0.2s ease,
-        border-color 0.2s ease,
+      min-height: 270px; padding: 30px;
+      background: linear-gradient(145deg, #171c22, #11151a);
+      border: 1px solid var(--border); border-radius: 20px;
+      transition: transform 0.2s ease, border-color 0.2s ease,
         box-shadow 0.2s ease;
     }
-
     .card:hover {
-      transform: translateY(-5px);
-      border-color: var(--yellow);
-
-      box-shadow:
-        0 18px 35px rgba(0, 0, 0, 0.25);
+      transform: translateY(-5px); border-color: var(--yellow);
+      box-shadow: 0 18px 35px rgba(0, 0, 0, 0.25);
     }
-
     .card-icon {
-      width: 55px;
-      height: 55px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      margin-bottom: 22px;
-      background: rgba(255, 176, 0, 0.13);
-      border-radius: 15px;
-      font-size: 27px;
+      width: 55px; height: 55px; display: flex; align-items: center;
+      justify-content: center; margin-bottom: 22px;
+      background: rgba(255, 176, 0, 0.13); border-radius: 15px; font-size: 27px;
     }
+    .card h3 { margin-bottom: 10px; font-size: 23px; }
+    .card p { color: var(--muted); }
+    .card-link { display: block; height: 100%; }
+    .card-link:focus-visible { outline: 2px solid var(--yellow); outline-offset: 5px; border-radius: 4px; }
 
-    .card h3 {
-      margin-bottom: 10px;
-      font-size: 23px;
-    }
-
-    .card p {
-      color: var(--muted);
-    }
-
-    .card-link {
-      display: block;
-      height: 100%;
-    }
-
-    .card-link:focus-visible {
-      outline: 2px solid var(--yellow);
-      outline-offset: 5px;
-      border-radius: 4px;
-    }
-
-    /* ABOUT SECTION */
-
-    .about-section {
-      background: #0e1217;
-    }
-
+    .about-section { background: #0e1217; }
     .about-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      align-items: stretch;
-      gap: 35px;
+      display: grid; grid-template-columns: 1fr 1fr;
+      align-items: stretch; gap: 35px;
     }
-
     .about-text {
-      padding: 38px;
-      background: #151a20;
-      border: 1px solid var(--border);
-      border-radius: 24px;
+      padding: 38px; background: #151a20;
+      border: 1px solid var(--border); border-radius: 24px;
     }
-
-    .about-text h2 {
-      margin-bottom: 18px;
-      font-size: 42px;
-      line-height: 1.1;
-    }
-
-    .about-text p {
-      margin-bottom: 16px;
-      color: var(--muted);
-    }
-
-    .statistics {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 15px;
-    }
-
+    .about-text h2 { margin-bottom: 18px; font-size: 42px; line-height: 1.1; }
+    .about-text p { margin-bottom: 16px; color: var(--muted); }
+    .statistics { display: grid; grid-template-columns: repeat(2, 1fr); gap: 15px; }
     .stat {
-      min-height: 155px;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      padding: 20px;
-      background: var(--surface-light);
-      border: 1px solid var(--border);
-      border-radius: 20px;
-      text-align: center;
+      min-height: 155px; display: flex; flex-direction: column;
+      align-items: center; justify-content: center; padding: 20px;
+      background: var(--surface-light); border: 1px solid var(--border);
+      border-radius: 20px; text-align: center;
     }
-
-    .stat strong {
-      margin-bottom: 8px;
-      color: var(--yellow);
-      font-size: 31px;
-      font-weight: 900;
-    }
-
-    .stat span {
-      color: var(--muted);
-      font-size: 14px;
-    }
-
-    /* CONNECT SECTION */
+    .stat strong { margin-bottom: 8px; color: var(--yellow); font-size: 31px; font-weight: 900; }
+    .stat span { color: var(--muted); font-size: 14px; }
 
     .connect-box {
       padding: 60px 30px;
-
-      background:
-        linear-gradient(
-          120deg,
-          rgba(255, 176, 0, 0.18),
-          rgba(255, 104, 0, 0.05)
-        ),
-        #151a20;
-
+      background: linear-gradient(120deg, rgba(255, 176, 0, 0.18), rgba(255, 104, 0, 0.05)), #151a20;
       border: 1px solid rgba(255, 176, 0, 0.35);
-      border-radius: 28px;
-      text-align: center;
+      border-radius: 28px; text-align: center;
     }
-
-    .connect-box h2 {
-      margin-bottom: 12px;
-      font-size: clamp(38px, 6vw, 62px);
-      line-height: 1.1;
+    .connect-box h2 { margin-bottom: 12px; font-size: clamp(38px, 6vw, 62px); line-height: 1.1; }
+    .connect-box p { max-width: 710px; margin: 0 auto 28px; color: var(--muted); font-size: 17px; }
+    .center-buttons { justify-content: center; }
+    /* Keep all lower social links black, and highlight them yellow on hover/focus. */
+    .center-buttons .button {
+      color: #fff;
+      background: #080b0f;
+      border: 1px solid #3b424d;
+      box-shadow: none;
     }
-
-    .connect-box p {
-      max-width: 710px;
-      margin: 0 auto 28px;
-      color: var(--muted);
-      font-size: 17px;
+    .center-buttons .button:hover,
+    .center-buttons .button:focus-visible {
+      color: #111;
+      background: var(--yellow);
+      border-color: var(--yellow);
+      box-shadow: 0 10px 24px rgba(255, 176, 0, 0.22);
     }
-
-    .center-buttons {
-      justify-content: center;
-    }
-
-    /* FOOTER */
+    .center-buttons .button:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
 
     footer {
-      padding: 32px 0;
-      color: #9fa7b2;
-      background: var(--background);
-      border-top: 1px solid #252b33;
-      text-align: center;
+      padding: 32px 0; color: #9fa7b2; background: var(--background);
+      border-top: 1px solid #252b33; text-align: center;
     }
-
-    /* TABLET */
 
     @media (max-width: 850px) {
-      .nav-links {
-        display: none;
-      }
-
-      .hero-grid,
-      .about-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .hero {
-        padding: 55px 0;
-      }
-
-      .hero-visual {
-        min-height: 410px;
-      }
-
-      .cards {
-        grid-template-columns: 1fr;
-      }
+      .nav-links { display: none; }
+      .hero-grid, .about-grid { grid-template-columns: 1fr; }
+      .hero { padding: 55px 0; }
+      .hero-visual { height: 410px; }
+      .hero-logo-image { height: 320px; }
+      .cards { grid-template-columns: 1fr; }
     }
-
-    /* MOBILE */
-
     @media (max-width: 520px) {
-      .container {
-        width: 92%;
-      }
-
-      .brand {
-        font-size: 16px;
-      }
-
-      .nav-logo {
-        width: 47px;
-        height: 47px;
-      }
-
-      .hero h1 {
-        font-size: 58px;
-        letter-spacing: -3px;
-      }
-
-      .buttons {
-        flex-direction: column;
-      }
-
-      .button {
-        width: 100%;
-        text-align: center;
-      }
-
-      .hero-visual {
-        min-height: 340px;
-        padding: 70px 20px 30px;
-      }
-
-      .hero-logo-image {
-        width: 94%;
-        max-height: 285px;
-      }
-
-      .follower-box {
-        top: 14px;
-        right: 14px;
-        padding: 10px 13px;
-      }
-
-      .follower-box strong {
-        font-size: 23px;
-      }
-
-      .statistics {
-        grid-template-columns: 1fr;
-      }
-
-      .about-text {
-        padding: 28px 23px;
-      }
-
-      .about-text h2 {
-        font-size: 34px;
-      }
-
-      .connect-box {
-        padding: 45px 20px;
-      }
+      .container { width: 92%; }
+      .brand { font-size: 16px; }
+      .nav-logo { width: 47px; height: 47px; }
+      .hero h1 { font-size: 58px; letter-spacing: -3px; }
+      .buttons { flex-direction: column; }
+      .button { width: 100%; text-align: center; }
+      .hero-visual { height: 340px; padding: 55px 20px 20px; }
+      .hero-logo-image { width: 94%; height: 250px; }
+      .follower-box { top: 14px; right: 14px; padding: 10px 13px; }
+      .follower-box strong { font-size: 23px; }
+      .statistics { grid-template-columns: 1fr; }
+      .about-text { padding: 28px 23px; }
+      .about-text h2 { font-size: 34px; }
+      .connect-box { padding: 45px 20px; }
     }
   </style>
 </head>
-
 <body>
-
-  <!-- NAVIGATION -->
-
   <nav class="navbar">
     <div class="container nav-container">
-
-      <a
-        href="#home"
-        class="brand"
-        aria-label="Har Ventures homepage"
-      >
-        <img
-          src="img/logo1.png"
-          alt="Har Ventures logo"
-          class="nav-logo"
-        >
-
+      <a href="#home" class="brand" aria-label="Har Ventures homepage">
+        <img src="img/logo1.png" alt="Har Ventures logo" class="nav-logo">
         <span>HAR VENTURES ツ</span>
       </a>
-
       <ul class="nav-links">
-        <li>
-          <a href="#content">Adventures</a>
-        </li>
-
-        <li>
-          <a href="#about">About</a>
-        </li>
-
-        <li>
-          <a href="#connect">Connect</a>
-        </li>
+        <li><a href="#content">Adventures</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#connect">Connect</a></li>
       </ul>
-
     </div>
   </nav>
 
   <main>
-
-    <!-- HERO SECTION -->
-
     <section class="hero" id="home">
       <div class="container hero-grid">
-
         <div class="hero-content">
-
-          <span class="small-label">
-            Local Creator · Isabela
-          </span>
-
-          <h1>
-            <span>IDOL HAR</span>
-            <br>
-            Ventures ツ
-          </h1>
-
-          <p class="tagline">
-            Bawat Biyahe, May Kuwento.
-          </p>
-
+          <span class="small-label">Local Creator · Isabela</span>
+          <h1><span>IDOL HAR</span><br>Ventures ツ</h1>
+          <p class="tagline">Bawat Biyahe, May Kuwento.</p>
           <p class="hero-description">
-            An Ilocano motovlogger, content creator and Teacher on Facebook, Instagram, TikTok and Youtube who frequently addresses viewers as "mga idol". He is known for motorcycle ride vlogs around Isabela, Cagayan Valley, sticker giveaways, and "Angpao Drop" treasure hunt videos.
+            An Ilocano motovlogger, content creator and Teacher on Facebook, Instagram, TikTok and Youtube who frequently addresses viewers as "mga idol". He is known for motorcycle ride vlogs around [...]
           </p>
-
-        <!-- LARGE LOGO -->
+        </div>
 
         <div class="hero-visual">
-
           <div class="follower-box">
             <strong>1.20M+</strong>
             <span>Facebook Followers</span>
           </div>
-
-          <img
-            src="img/logo1.png"
-            alt="Har Ventures official logo"
-            class="hero-logo-image"
-          >
-
+          <img src="img/logo1.png" alt="Har Ventures official logo" class="hero-logo-image">
         </div>
-
       </div>
     </section>
-
-    <!-- CONTENT SECTION -->
 
     <section class="section" id="content">
       <div class="container">
-
-        <h2 class="section-title">
-          Explore the Journey
-        </h2>
-
+        <h2 class="section-title">Explore the Journey</h2>
         <p class="section-intro">
-          From provincial roads and local food stops to
-          community features, every upload celebrates
-          places, people, and stories worth discovering.
+          From provincial roads and local food stops to community features, every upload celebrates places, people, and stories worth discovering.
         </p>
-
         <div class="cards">
-
           <article class="card">
-            <a
-              href="https://www.facebook.com/691630294631395/playlists/3047466975438754"
-              class="card-link"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="Watch the Angpao Hunt Challenge Facebook playlist"
-            >
-              <div class="card-icon" aria-hidden="true">
-                🧧
-              </div>
-
+            <a href="https://www.facebook.com/691630294631395/playlists/3047466975438754" class="card-link" target="_blank" rel="noopener noreferrer" aria-label="Watch the Angpao Hunt Challenge Facebook playlist">
+              <div class="card-icon" aria-hidden="true">🧧</div>
               <h3>Angpao Hunt Challenge</h3>
-
-              <p>
-                Exciting hunts, hidden rewards, and unforgettable moments as participants search for lucky angpaos and special prizes.
-              </p>
+              <p>Exciting hunts, hidden rewards, and unforgettable moments as participants search for lucky angpaos and special prizes.</p>
             </a>
           </article>
-
           <article class="card">
-            <a
-              href="https://www.facebook.com/691630294631395/playlists/1155648229504462"
-              class="card-link"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="Watch Adventures of HPG and Beyond on Facebook"
-            >
-              <div class="card-icon" aria-hidden="true">
-                🏍️
-              </div>
-
+            <a href="https://www.facebook.com/691630294631395/playlists/1155648229504462" class="card-link" target="_blank" rel="noopener noreferrer" aria-label="Watch Adventures of HPG and Beyond on Facebook">
+              <div class="card-icon" aria-hidden="true">🏍️</div>
               <h3>Adventures of HPG and Beyond</h3>
-
-              <p>
-                Follow exciting road journeys, HPG features, daily vlogs, community events, and unforgettable experiences across the region.
-              </p>
+              <p>Follow exciting road journeys, HPG features, daily vlogs, community events, and unforgettable experiences across the region.</p>
             </a>
           </article>
-
           <article class="card">
-            <a
-              href="https://www.facebook.com/691630294631395/playlists/1553828482708158"
-              class="card-link"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="Watch Har Ventures Horror Stories on Facebook"
-            >
-              <div class="card-icon" aria-hidden="true">
-                👻
-              </div>
-
+            <a href="https://www.facebook.com/691630294631395/playlists/1553828482708158" class="card-link" target="_blank" rel="noopener noreferrer" aria-label="Watch Har Ventures Horror Stories on Facebook">
+              <div class="card-icon" aria-hidden="true">👻</div>
               <h3>Har Ventures Horror Stories</h3>
-
-              <p>
-                Watch a collection of creepy stories, supernatural encounters, and mysterious events guaranteed to send shivers down your spine.
-              </p>
+              <p>Watch a collection of creepy stories, supernatural encounters, and mysterious events guaranteed to send shivers down your spine.</p>
             </a>
           </article>
-
         </div>
       </div>
     </section>
 
-    <!-- ABOUT SECTION -->
-
-    <section
-      class="section about-section"
-      id="about"
-    >
+    <section class="section about-section" id="about">
       <div class="container about-grid">
-
         <div class="about-text">
-
-          <h2>
-            About Har Ventures
-          </h2>
-
-          <p>
-            Har Ventures is a local adventure and lifestyle
-            platform built around curiosity, travel,
-            technology, community, and the belief that
-            ordinary days can become stories worth sharing.
-          </p>
-
-          <p>
-            The platform connects audiences with local
-            destinations, food businesses, road experiences,
-            and community-centered content through relatable
-            videos and social media posts.
-          </p>
-
+          <h2>About Har Ventures</h2>
+          <p>Har Ventures is a local adventure and lifestyle platform built around curiosity, travel, technology, community, and the belief that ordinary days can become stories worth sharing.</p>
+          <p>The platform connects audiences with local destinations, food businesses, road experiences, and community-centered content through relatable videos and social media posts.</p>
         </div>
-
         <div class="statistics">
-
-          <div class="stat">
-            <strong>1.20M+</strong>
-            <span>Facebook Followers</span>
-          </div>
-
-          <div class="stat">
-            <strong>1.28M+</strong>
-            <span>YouTube Subscribers</span>
-          </div>
-
-          <div class="stat">
-            <strong>20.1K</strong>
-            <span>Facebook Reels</span>
-          </div>
-
-          <div class="stat">
-            <strong>1.14K</strong>
-            <span>YouTube Videos</span>
-          </div>
-
+          <div class="stat"><strong>1.20M+</strong><span>Facebook Followers</span></div>
+          <div class="stat"><strong>1.28M+</strong><span>YouTube Subscribers</span></div>
+          <div class="stat"><strong>20.1K</strong><span>Facebook Reels</span></div>
+          <div class="stat"><strong>1.14K</strong><span>YouTube Videos</span></div>
         </div>
-
       </div>
     </section>
-
-    <!-- CONNECT SECTION -->
 
     <section class="section" id="connect">
       <div class="container">
-
         <div class="connect-box">
-
-          <h2>
-            Ride. Discover. Share.
-          </h2>
-
-          <p>
-            Follow Har Ventures for new adventures,
-            local discoveries, food features, and stories
-            from the road. Connect through the official
-            social media pages for partnerships and
-            collaborations.
-          </p>
-
-         <div class="buttons center-buttons">
-  <a
-    href="https://www.facebook.com/vhinGARCIA05"
-    class="button button-primary"
-    target="_blank"
-    rel="noopener noreferrer"
-  >
-    Facebook
-  </a>
-
-  <a
-    href="https://www.instagram.com/vhingarcia05"
-    class="button button-secondary"
-    target="_blank"
-    rel="noopener noreferrer"
-  >
-    Instagram
-  </a>
-
-  <a
-    href="https://www.youtube.com/@vhingarcia05"
-    class="button button-secondary"
-    target="_blank"
-    rel="noopener noreferrer"
-  >
-    YouTube
-  </a>
-
-  <a
-    href="https://www.tiktok.com/@vhingarcia05"
-    class="button button-secondary"
-    target="_blank"
-    rel="noopener noreferrer"
-  >
-    TikTok
-  </a>
-
-  <a
-    href="https://x.com/vhinGARCIA05"
-    class="button button-secondary"
-    target="_blank"
-    rel="noopener noreferrer"
-  >
-    X
-  </a>
-</div>
-
+          <h2>Ride. Discover. Share.</h2>
+          <p>Follow Har Ventures for new adventures, local discoveries, food features, and stories from the road. Connect through the official social media pages for partnerships and collaborations.</p>
+          <div class="buttons center-buttons">
+            <a href="https://www.facebook.com/vhinGARCIA05" class="button button-primary" target="_blank" rel="noopener noreferrer">Facebook</a>
+            <a href="https://www.instagram.com/vhingarcia05" class="button button-secondary" target="_blank" rel="noopener noreferrer">Instagram</a>
+            <a href="https://www.youtube.com/@vhingarcia05" class="button button-secondary" target="_blank" rel="noopener noreferrer">YouTube</a>
+            <a href="https://www.tiktok.com/@vhingarcia05" class="button button-secondary" target="_blank" rel="noopener noreferrer">TikTok</a>
+            <a href="https://x.com/vhinGARCIA05" class="button button-secondary" target="_blank" rel="noopener noreferrer">X</a>
+          </div>
         </div>
       </div>
     </section>
-
   </main>
-
-  <!-- FOOTER -->
 
   <footer>
     <div class="container">
-
-      <p>
-        &copy; 2026 Har Ventures.
-        All rights reserved.
-      </p>
-
+      <p>&copy; 2026 Har Ventures. All rights reserved.</p>
     </div>
   </footer>
-
 </body>
 </html>
