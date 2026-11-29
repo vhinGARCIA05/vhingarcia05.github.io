@@ -423,6 +423,17 @@
       color: var(--muted);
     }
 
+    .card-link {
+      display: block;
+      height: 100%;
+    }
+
+    .card-link:focus-visible {
+      outline: 2px solid var(--yellow);
+      outline-offset: 5px;
+      border-radius: 4px;
+    }
+
     /* ABOUT SECTION */
 
     .about-section {
@@ -753,19 +764,23 @@
         <div class="cards">
 
           <article class="card">
+            <a
+              href="https://www.facebook.com/691630294631395/playlists/3047466975438754"
+              class="card-link"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Watch the Angpao Hunt Challenge Facebook playlist"
+            >
+              <div class="card-icon" aria-hidden="true">
+                🧧
+              </div>
 
-            <div class="card-icon">
-              🏍️
-            </div>
+              <h3>Angpao Hunt Challenge</h3>
 
-            <h3>Rides and Road Trips</h3>
-
-            <p>
-              Weekend rides, provincial adventures,
-              scenic roads, and memorable stops around
-              Isabela and beyond.
-            </p>
-
+              <p>
+                Exciting hunts, hidden rewards, and unforgettable moments as participants search for lucky angpaos and special prizes.
+              </p>
+            </a>
           </article>
 
           <article class="card">
