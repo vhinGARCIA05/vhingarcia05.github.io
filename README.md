@@ -2,7 +2,7 @@
 
 Official website for **Har Ventures**, a local adventure, motorcycle, food, and lifestyle content creator platform based in Isabela, Philippines.
 
-🌐 **Live Site:** [https://github.io](https://github.io)
+🌐 **Live Site:** [https://vhingarcia05.github.io](https://vhingarcia05.github.io)
 
 ---
 
